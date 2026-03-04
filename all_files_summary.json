@@ -1,0 +1,19 @@
+{
+  "backend/main.mo": "Motoko actor defining Client and Visit types with functions to add clients, record visits with payment/package/therapist/spa details, and query visit history and client data using a Map-based storage.",
+  "feature_evidence.json": "Feature evidence report documenting four implemented features: mobile/OTP verification, visit recording form, visit history display, and wellness-inspired UI theme with corresponding file mappings and test IDs.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of frontend files describing the wellness color palette, Tailwind config, authentication flow, layout components, verification/form/history components, and React Query hooks.",
+  "frontend/index.css": "Tailwind CSS configuration with custom OKLCH color variables for light and dark modes, defining a wellness-inspired palette with earth tones, borders, shadows, and chart colors.",
+  "frontend/index.html": "HTML entry point with UTF-8 charset, viewport meta tag, title 'Spa Client Management System', and script loading the React app from main.tsx.",
+  "frontend/src/App.tsx": "Main React app component managing authentication state, coordinating MobileVerification, VisitForm, and VisitHistory components with QueryClient provider and refresh triggers.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component providing header with logo/branding/logout button, main content area with max-width container, and footer with copyright and caffeine.ai attribution.",
+  "frontend/src/components/MobileVerification.tsx": "Mobile verification component with phone number input, simulated 6-digit OTP generation/verification, client name entry, and backend integration to check/add clients before authentication.",
+  "frontend/src/components/VisitForm.tsx": "Visit recording form with payment amount input, package/spa center dropdowns (with custom options), therapist name field, validation, backend mutation, and success animation.",
+  "frontend/src/components/VisitHistory.tsx": "React component that displays a client's visit history by fetching visits from the backend actor, showing details like date, payment amount, package, therapist, spa location, and notes in a card-based layout with loading and empty states.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that creates and manages the backend actor instance using Internet Identity authentication, automatically invalidating and refetching dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login/logout state, identity persistence via AuthClient, and providing authentication status throughout the app.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for fetching client visits and client data from the backend actor, with automatic sorting and error handling.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a spa-inspired color palette using warm earth tones, terracotta primary, sage secondary, and mint accent colors in both light and dark modes.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query client and Internet Identity provider, then renders the root App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom fonts (Inter, Poppins), OKLCH color system for spa-themed palette, custom shadows, spacing, and animation keyframes for UI effects.",
+  "project_state.json": "Project metadata defining a multi-spa center client management system with mobile-based authentication, OTP verification, visit tracking, and listing existing and pending feature requirements."
+}

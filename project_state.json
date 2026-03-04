@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Multi-spa center client management system with mobile-based client records, OTP verification, package tracking, therapist assignment, payment history, and visit history retrieval",
+  "architectural_notes": [
+    "Multi-spa center support required",
+    "Mobile number as primary client identifier",
+    "OTP-based authentication for client verification",
+    "Store visit history: payment, package, therapist, spa name per visit"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-build-a-mobile-number-entry-and-otp-verification-screen-with-input-fields-for-phone-number-and-otp-code-and-verification-button",
+      "title": "Build a mobile number entry and OTP verification screen with input fields for phone number and OTP code, and verification button",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-form-to-record-new-client-visits-with-fields-for-payment-amount-package-selection-dropdown-or-input-therapist-name-and-spa-center-name",
+      "title": "Create a form to record new client visits with fields for: payment amount, package selection (dropdown or input), therapist name, and spa center name",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-visit-history-display-that-shows-all-previous-visits-for-the-authenticated-client-including-payment-package-therapist-spa-name-and-visit-date-for-each-record",
+      "title": "Build a visit history display that shows all previous visits for the authenticated client, including payment, package, therapist, spa name, and visit date for each record",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-cohesive-visual-theme-with-warm-wellness-inspired-colors-earth-tones-soft-greens-or-calming-neutrals-clean-typography-suited-for-service-businesses-and-a-professional-spa-like-aesthetic-with-spacious-layouts-and-subtle-rounded-elements",
+      "title": "Design a cohesive visual theme with warm, wellness-inspired colors (earth tones, soft greens, or calming neutrals), clean typography suited for service businesses, and a professional spa-like aesthetic with spacious layouts and subtle rounded elements",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Client registration with mobile number and OTP verification",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Store client visit data: payment amount, package selected, therapist, and spa location",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Retrieve and display client's previous visit history by mobile number",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Create a backend data model to store client records with fields: mobile number (unique identifier), name, and a list of visits",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Implement backend functions for OTP generation and verification for mobile number authentication",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Create a backend visit record data structure that stores: payment amount, package name, therapist name, spa center name, and visit timestamp",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Implement backend function to add a new visit record to an existing client's history",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Implement backend function to retrieve all previous visits for a client by their mobile number",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Spa Client Management System",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

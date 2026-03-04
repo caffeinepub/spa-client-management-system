@@ -1,0 +1,10 @@
+{
+  "frontend/src/index.css": "Global styles with wellness-inspired OKLCH color palette featuring warm earth tones (terracotta primary), soft sage secondary, and calming mint accents for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with spa-themed color tokens, custom font families (Inter, Poppins), extended spacing, soft shadows, and smooth animations for a professional wellness aesthetic.",
+  "frontend/src/App.tsx": "Main application component managing authentication state, mobile verification flow, and coordinating between verification, visit form, and history components with refresh triggers.",
+  "frontend/src/components/Layout.tsx": "Application layout wrapper providing consistent header with branding and logout, spacious main content area, and footer with attribution and current year.",
+  "frontend/src/components/MobileVerification.tsx": "Mobile number and OTP verification component with simulated OTP generation, 6-digit input, client registration/lookup, and smooth transition to authenticated state.",
+  "frontend/src/components/VisitForm.tsx": "Visit recording form with payment amount, package selection (with common options and custom input), therapist name, spa center selection, validation, and success feedback.",
+  "frontend/src/components/VisitHistory.tsx": "Visit history display showing all client visits sorted by most recent first, with formatted dates, payment amounts, and detailed visit information in card layout with empty state.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching visit history and client data from backend with proper sorting, error handling, and loading states."
+}

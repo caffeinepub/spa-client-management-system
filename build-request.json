@@ -1,0 +1,186 @@
+{
+  "kind": "build_request",
+  "title": "Build multi-spa client management system with OTP verification and visit tracking",
+  "projectName": "Spa Client Manager",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a backend data model to store client records with fields: mobile number (unique identifier), name, and a list of visits",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "WANT O STORE MY CLIENT DATA, LIKE CLIENT MOBILE NUMBER"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Client record includes mobile number as primary identifier",
+        "Each client can have multiple visit records associated with their mobile number",
+        "Mobile number is stored in a format that supports international numbers"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement backend functions for OTP generation and verification for mobile number authentication",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "CLIENT MOBILE NUMBER WITH OTP VERIFICATION"
+        ]
+      },
+      "acceptanceCriteria": [
+        "System can generate a unique OTP code for a given mobile number",
+        "OTP verification function validates the code against the mobile number",
+        "OTP expires after a reasonable time period (e.g., 10 minutes)"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a backend visit record data structure that stores: payment amount, package name, therapist name, spa center name, and visit timestamp",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "HOW MUCH HE PAID AND WHAT THE PAKCKAGE HE TAKE AND THEREPIST HE SELECTED SPA NAME"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visit record captures payment amount as a numeric value",
+        "Package name, therapist name, and spa center name are stored as text fields",
+        "Each visit includes an automatic timestamp of when it was recorded"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement backend function to add a new visit record to an existing client's history",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Function accepts mobile number and visit details as parameters",
+        "New visit is appended to the client's visit history",
+        "Returns confirmation of successful visit addition"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement backend function to retrieve all previous visits for a client by their mobile number",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "WHENEVER HE VISITS AGAIN WITH THE MOBILE NUMBER IT SHOULD DISPLAY ALL HIS PREVIOUS VISITS"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Function accepts mobile number as input parameter",
+        "Returns complete visit history with all recorded details",
+        "Visits are ordered chronologically with most recent first"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Build a mobile number entry and OTP verification screen with input fields for phone number and OTP code, and verification button",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "CLIENT MOBILE NUMBER WITH OTP VERIFICATION"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Screen includes a formatted mobile number input field",
+        "OTP request button triggers code generation",
+        "OTP input field appears after code is sent",
+        "Verification button validates the entered OTP",
+        "Clear error messages for invalid OTP or network issues"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create a form to record new client visits with fields for: payment amount, package selection (dropdown or input), therapist name, and spa center name",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "HOW MUCH HE PAID AND WHAT THE PAKCKAGE HE TAKE AND THEREPIST HE SELECTED SPA NAME"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes labeled input for payment amount with currency formatting",
+        "Package field allows selecting or entering package name",
+        "Therapist name can be entered or selected",
+        "Spa center name can be entered or selected",
+        "Submit button saves the visit record and shows confirmation"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Build a visit history display that shows all previous visits for the authenticated client, including payment, package, therapist, spa name, and visit date for each record",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "IT SHOULD DISPLAY ALL HIS PREVIOUS VISITS"
+        ]
+      },
+      "acceptanceCriteria": [
+        "History view displays after successful mobile number verification",
+        "Each visit is shown as a card or row with all recorded details",
+        "Visits are sorted with most recent first",
+        "Clear message displayed when no previous visits exist",
+        "History automatically updates after adding a new visit"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Design a cohesive visual theme with warm, wellness-inspired colors (earth tones, soft greens, or calming neutrals), clean typography suited for service businesses, and a professional spa-like aesthetic with spacious layouts and subtle rounded elements",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color palette evokes relaxation and professionalism appropriate for spa centers",
+        "Typography is clear and readable for both staff and client-facing views",
+        "Layout feels spacious and uncluttered",
+        "Visual style is consistent across all screens"
+      ]
+    }
+  ],
+  "constraints": [
+    "OTP verification must be functional but note that actual SMS sending is not supported; use simulated OTP for demonstration",
+    "Mobile number must be the unique identifier for clients across all spa centers"
+  ],
+  "nonGoals": [
+    "Integration with external SMS providers for OTP delivery",
+    "Multi-user authentication system for spa staff or administrators",
+    "Advanced reporting or analytics dashboards",
+    "Appointment scheduling or booking functionality",
+    "Inventory management for spa products or supplies"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

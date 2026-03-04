@@ -1,0 +1,118 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Spa Client Manager - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Build mobile number entry and OTP verification screen",
+      "acceptanceCriteria": [
+        "Screen includes a formatted mobile number input field",
+        "OTP request button triggers code generation",
+        "OTP input field appears after code is sent",
+        "Verification button validates the entered OTP",
+        "Clear error messages for invalid OTP or network issues"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/MobileVerification.tsx",
+          "operation": "create",
+          "description": "Create mobile number and OTP verification component with phone number input, OTP request button, OTP input field (shown after request), and verification button. Use shadcn-ui Input and Button components. Implement simulated OTP generation and verification logic. Handle loading and error states with clear user feedback."
+        },
+        {
+          "path": "frontend/src/hooks/useMobileVerification.ts",
+          "operation": "create",
+          "description": "Create custom hook to manage OTP verification flow state including mobile number input, OTP generation (simulated), OTP validation, loading states, and error handling. Store verified mobile number for subsequent operations."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create form to record new client visits",
+      "acceptanceCriteria": [
+        "Form includes labeled input for payment amount with currency formatting",
+        "Package field allows selecting or entering package name",
+        "Therapist name can be entered or selected",
+        "Spa center name can be entered or selected",
+        "Submit button saves the visit record and shows confirmation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/VisitForm.tsx",
+          "operation": "create",
+          "description": "Create visit recording form component with fields for payment amount (numeric input with currency formatting), package name (input or select), therapist name (input or select), and spa center name (input or select). Use shadcn-ui Form, Input, Select, and Button components. Call backend addVisit method with verified mobile number. Show success confirmation and handle errors. Emit event or callback on successful submission to trigger history refresh."
+        },
+        {
+          "path": "frontend/src/hooks/useVisitForm.ts",
+          "operation": "create",
+          "description": "Create custom hook to manage visit form state, validation, and submission logic. Handle form data, call backend addVisit function, manage loading and success states, and provide error handling for form submission."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Build visit history display showing all previous client visits",
+      "acceptanceCriteria": [
+        "History view displays after successful mobile number verification",
+        "Each visit is shown as a card or row with all recorded details",
+        "Visits are sorted with most recent first",
+        "Clear message displayed when no previous visits exist",
+        "History automatically updates after adding a new visit"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/VisitHistory.tsx",
+          "operation": "create",
+          "description": "Create visit history display component that fetches and displays all visits for the verified mobile number using backend getVisits method. Display each visit as a card showing payment amount, package name, therapist name, spa center name, and formatted timestamp. Sort visits with most recent first. Show empty state message when no visits exist. Use shadcn-ui Card components for visit display."
+        },
+        {
+          "path": "frontend/src/hooks/useVisitHistory.ts",
+          "operation": "create",
+          "description": "Create custom hook to fetch and manage visit history data from backend getVisits method. Handle loading states, errors, and provide refresh capability to reload visits after new visit is added. Sort visits by timestamp in descending order."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Design cohesive visual theme with warm wellness-inspired aesthetic",
+      "acceptanceCriteria": [
+        "Color palette evokes relaxation and professionalism appropriate for spa centers",
+        "Typography is clear and readable for both staff and client-facing views",
+        "Layout feels spacious and uncluttered",
+        "Visual style is consistent across all screens"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles with wellness-inspired color palette using CSS custom properties. Define warm earth tones, soft greens, and calming neutrals for primary, secondary, and accent colors. Set spacious layout defaults with comfortable padding and margins. Apply subtle rounded corners globally."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind theme with spa-inspired color palette including warm earth tones (browns, beiges), soft greens, and calming neutrals. Define custom spacing scale for spacious layouts. Configure rounded border radius values for subtle rounded elements. Set professional, readable font family for service business context."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create layout wrapper component that provides consistent structure across all views. Include header with app branding, spacious main content area with max-width constraint for readability, and apply wellness-inspired styling. Use the configured theme colors and spacing for cohesive visual presentation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Wire mobile verification screen into application routing and navigation",
+      "acceptanceCriteria": [
+        "Mobile verification screen is accessible as the initial entry point",
+        "Navigation flow progresses to visit management after successful verification"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Integrate MobileVerification component as the initial screen. Implement state management to track verification status. After successful mobile verification, display VisitForm and VisitHistory components. Wrap all screens in Layout component for consistent styling. Manage authenticated mobile number state and pass to child components."
+        }
+      ]
+    }
+  ]
+}

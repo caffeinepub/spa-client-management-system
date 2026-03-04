@@ -1,0 +1,79 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-build-a-mobile-number-entry-and-otp-verification-screen-with-input-fields-for-phone-number-and-otp-code-and-verification-button",
+      "featureTitle": "Build a mobile number entry and OTP verification screen with input fields for phone number and OTP code, and verification button",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-form-to-record-new-client-visits-with-fields-for-payment-amount-package-selection-dropdown-or-input-therapist-name-and-spa-center-name",
+      "featureTitle": "Create a form to record new client visits with fields for: payment amount, package selection (dropdown or input), therapist name, and spa center name",
+      "files": [
+        "frontend/src/components/VisitForm.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-visit-history-display-that-shows-all-previous-visits-for-the-authenticated-client-including-payment-package-therapist-spa-name-and-visit-date-for-each-record",
+      "featureTitle": "Build a visit history display that shows all previous visits for the authenticated client, including payment, package, therapist, spa name, and visit date for each record",
+      "files": [
+        "frontend/src/components/VisitHistory.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-cohesive-visual-theme-with-warm-wellness-inspired-colors-earth-tones-soft-greens-or-calming-neutrals-clean-typography-suited-for-service-businesses-and-a-professional-spa-like-aesthetic-with-spacious-layouts-and-subtle-rounded-elements",
+      "featureTitle": "Design a cohesive visual theme with warm, wellness-inspired colors (earth tones, soft greens, or calming neutrals), clean typography suited for service businesses, and a professional spa-like aesthetic with spacious layouts and subtle rounded elements",
+      "files": [
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
